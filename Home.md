@@ -80,6 +80,20 @@ GitHub Desktop の左側に commit コメントを書くエリアと **commit**�
 
 に除外するファイル等を列挙します。
 
+```
+# etrobo related files
+app
+asp
+*.asp
+currentapp
+*.status
+__race/
+*.log
+log.txt
+*.md5sum
+result.json
+```
+
 ## 諸注意
 Windows上での管理になるので、アクセス権が絡むような実行ファイルは権限が崩れるかもしれません。
 
