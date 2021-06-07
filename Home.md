@@ -61,11 +61,12 @@ GitHub Desktop の左側に commit コメントを書くエリアと **commit**�
 **File メニュー → Clone repository...**
 
 ３つタブがあります
-GitHub.com （自分のアカウントで参照できるリポジトリ）
 
-GitHub Enterprise  （おそらく使わないです） 
+・GitHub.com （自分のアカウントで参照できるリポジトリ）
 
-URL （リポジトリのURLがわかっている場合）
+・GitHub Enterprise  （おそらく使わないです） 
+
+・URL （リポジトリのURLがわかっている場合）
 
 いずれも、下部の Local Path の **Choose...** で、WSL上のフォルダを選択します（プロジェクトを保存したフォルダの上位階層、この場合は workspace）。
 
