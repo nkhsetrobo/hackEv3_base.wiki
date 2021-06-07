@@ -50,12 +50,24 @@ choose... ボタンより、フォルダ選択のダイアログを表示
 
 最後に Add repository ボタンで確定します。
 
+GitHub Desktop の左側に commit コメントを書くエリアと commit ボタンがあるので、初回コミットをします。
+
 上部の Publish branch ボタンで github へ書き込まれます。
 
 ### 設定例2（既存のgithubからクローン）
 
 すでにgithubで管理されている場合は、そのプロジェクトを clone します。すでにコマンドでgithubへのpushが終わっている場合はこちらの方法です。
 
+File メニュー → Clone repository...
+
+３つタブがあります
+GitHub.com （自分のアカウントで参照できるリポジトリ）
+GitHub Enterprise  （おそらく使わないです） 
+URL （リポジトリのURLがわかっている場合）
+
+いずれも、下部の Local Path の Choose... で、WSL上のフォルダを選択します。
+
+標準はWindowsのローカルディレクトリになっているので、必ず最初に変更します。移動はできないので、間違えた場合は消して正しく選択しなおします。
 
 ### 設定例2 （不要なファイルを除外）
 
