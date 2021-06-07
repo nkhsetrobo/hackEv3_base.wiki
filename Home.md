@@ -5,7 +5,7 @@ guiでgithubとの連携が可能な Windows Application である GitHub Deskto
 以下のような方が対象です。
 
 * gitのコマンド使うの面倒な人
-* 手軽にgitを使いたい人
+* 手軽にgithubを使いたい人
 
 ## GitHub Desktop のインストール
 [GitHub Desktop](https://desktop.github.com/)
