@@ -19,7 +19,7 @@ guiでgithubとの連携が可能な Windows Application である GitHub Deskto
 
 エクスプローラ上で
 
-`\\wsl$`
+`\\wsl$`　(\ は￥の半角です)
 
 を叩くと Ubuntu のフォルダが見えるようになる。隠し共有であるので、エクスプローラのアドレスバーに直接叩く必要がある。
 
