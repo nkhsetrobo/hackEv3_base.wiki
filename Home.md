@@ -56,7 +56,7 @@ GitHub Desktop の左側に commit コメントを書くエリアと **commit**�
 
 ### 設定例2（既存のgithubリポジトリからクローン）
 
-すでにgithubで管理されている場合は、そのプロジェクトを clone します。すでにコマンドでgithubへのpushが終わっている場合はこちらの方法です。
+すでにgithubで管理されている場合は、そのプロジェクトを clone します。すでにコマンドでgithubへのpushが終わっている場合はこちらの方法です。２人目の共同作業者が行う作業もこちらです。
 
 **File メニュー → Clone repository...**
 
