@@ -42,32 +42,32 @@ WSLの隠し共有である `\\wsl$` から、WSL内のディレクトリを共�
 
 `git init`
 
-File メニュー → Add local repository...
+**File メニュー → Add local repository...**
 
-choose... ボタンより、フォルダ選択のダイアログを表示
+**choose...** ボタンより、フォルダ選択のダイアログを表示
 
 上部アドレスバーに `\\wsl$` と打ち込むと、以降フォルダをたどれます。
 
-最後に Add repository ボタンで確定します。
+最後に **Add repository** ボタンで確定します。
 
 GitHub Desktop の左側に commit コメントを書くエリアと commit ボタンがあるので、初回コミットをします。
 
-上部の Publish branch ボタンで github へ書き込まれます。
+上部の **Publish branch** ボタンで github へ書き込まれます。
 
 ### 設定例2（既存のgithubからクローン）
 
 すでにgithubで管理されている場合は、そのプロジェクトを clone します。すでにコマンドでgithubへのpushが終わっている場合はこちらの方法です。
 
-File メニュー → Clone repository...
+**File メニュー → Clone repository...**
 
 ３つタブがあります
 GitHub.com （自分のアカウントで参照できるリポジトリ）
 
 GitHub Enterprise  （おそらく使わないです） 
-z
+
 URL （リポジトリのURLがわかっている場合）
 
-いずれも、下部の Local Path の Choose... で、WSL上のフォルダを選択します（プロジェクトを保存したフォルダの上位階層、この場合は workspace）。
+いずれも、下部の Local Path の **Choose...** で、WSL上のフォルダを選択します（プロジェクトを保存したフォルダの上位階層、この場合は workspace）。
 
 最後のフォルダ名は手入力して決定します。
 
@@ -75,7 +75,7 @@ URL （リポジトリのURLがわかっている場合）
 
 ### 設定例3 （不要なファイルを除外）
 
-Repository メニュー → Repository Settings... →Ignored files
+**Repository メニュー → Repository Settings... →Ignored files**
 
 に除外するファイル等を列挙します。
 
