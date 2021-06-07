@@ -50,7 +50,7 @@ WSLの隠し共有である `\\wsl$` から、WSL内のディレクトリを共�
 
 最後に **Add repository** ボタンで確定します。
 
-GitHub Desktop の左側に commit コメントを書くエリアと **commit **ボタンがあるので、初回コミットをします。
+GitHub Desktop の左側に commit コメントを書くエリアと **commit**　ボタンがあるので、初回コミットをします。
 
 上部の **Publish branch** ボタンで github へ書き込まれます。
 
