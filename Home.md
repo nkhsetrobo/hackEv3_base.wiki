@@ -15,7 +15,7 @@ guiでgithubとの連携が可能な Windows Application である GitHub Deskto
 
 ## Windows のバージョン
 
-ネットワークのポイントを利用する
+事前準備
 
 エクスプローラ上で
 
@@ -23,16 +23,27 @@ guiでgithubとの連携が可能な Windows Application である GitHub Deskto
 
 を叩くと Ubuntu のフォルダが見えるようになる。隠し共有であるので、エクスプローラのアドレスバーに直接叩く必要がある。
 
-無反応の場合はWindows Updateで更新する必要がある。
+無反応の場合は**Windows Updateで更新が必要な可能性がある**。
 
 対応可能バージョンは Windows 10バージョン1903 以降と思われる。
-`winver` コマンドで確認する。
+`winver` コマンドで確認することができる。
 
 ## 設定のポイント
 
 WSLの隠し共有である `\\wsl$` から、WSL内のディレクトリを共有フォルダとして参照できるので、リポジトリのクローン先をそこに設定する。
 
-なお、Ubuntuのシンボリックリンクはファイルになってしまって参照できないので、直接 `\\wsl$\～\etrobo\hrp3\sdk\workspace` を指定する。
+なお、UbuntuのシンボリックリンクはWindowsから参照するとリンクとして機能しないので、直接 `\\wsl$\(Ubuntu-バージョン)\home\(user名)\etrobo\hrp3\sdk\workspace` を指定する。
+
+**WSL上のディレクトリ**
+
+`/home/(user名)/etrobo/workspace`
+→
+`/home/(user名)/etrobo/hrp3/sdk/workspace`
+
+**Windows上のディレクトリ（隠し共有）**
+
+`\\wsl$\(Ubuntu-バージョン)\home\(user名)\etrobo\hrp3\sdk\workspace`
+
 
 ### 設定例1（初期でリポジトリを作成する）
 
@@ -61,8 +72,6 @@ WSLの隠し共有である `\\wsl$` から、WSL内のディレクトリを共�
 
 * **File メニュー → Clone repository...**
 
-　　 下部の Local Path の **Choose...** で、WSL上のフォルダを選択します（プロジェクトを保存したフォルダの上位階層、この場合は workspace）。**標準はWindowsのローカルディレクトリになっているので、必ずCloneする前に変更します。** 最後のフォルダ名は手入力して決定します。間違えた場合は消して正しく選択しなおします。
-
 　　上の３つタブから適切なものを選びます
 
 　　・GitHub.com （自分のアカウントで参照できるリポジトリ）
@@ -70,6 +79,8 @@ WSLの隠し共有である `\\wsl$` から、WSL内のディレクトリを共�
 　　・GitHub Enterprise  （おそらく使わないです） 
 
 　　・URL （リポジトリのURLがわかっている場合）
+
+  クローンしたリポジトリの選択が終わってから、下部の Local Path の **Choose...** で、WSL上のフォルダを選択します（プロジェクトを保存したいフォルダの上位階層、この場合は workspace）。**標準はWindowsのローカルディレクトリになっているので、必ずCloneする前に変更します。** 
 
 　　最後に下部の **Clone** ボタンで確定します。
 
